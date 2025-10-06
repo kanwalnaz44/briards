@@ -1,0 +1,41 @@
+/* body{ */
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+body{
+    padding:20px;}
+    h1,h2,h3 a
+{
+   font-weight: normal ; 
+   color:#0088dd ;
+   margin:0px ;
+}
+h1{
+   font-family: Georgia, 'Times New Roman', Times, serif;
+     text-shadow:2px 2px 3px #6666;
+     padding-bottom:10px ;
+    
+}
+.it{
+    font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+     text-transform: uppercase;
+     color: rgba(0, 0, 255, 0.712);
+     word-spacing:3px;
+     line-height:1px ; 
+    letter-spacing:0.1cm;
+    
+}
+.intro{
+     font-family: Arial, sans-serif ;
+     font-weight: 500;
+}
+h2{
+    color: rgba(0, 119, 255, 0.719);
+}
+p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: lighter      ;
+}
+.cr{
+    text-align: right;
+    line-height:2cm ; 
+    font-style: italic;
+}
